@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Quantum Flow E-Commerce",
+    "description": "A high-performance headless e-commerce store built with Next.js and Shopify API. Features real-time inventory tracking, edge function cart logic, and sub-second page loads.",
+    "tags": ["React", "Next.js", "Tailwind", "Shopify GraphQL"],
+    "github": "https://github.com",
+    "demo": "https://demo.com"
+  },
+  {
+    "id": "2",
+    "title": "Astra Dashboard Analytics",
+    "description": "Enterprise-grade financial dashboard aggregating streams from multiple blockchain nodes. Designed with robust data visualization highlighting predictive metric trends.",
+    "tags": ["TypeScript", "Recharts", "Framer Motion", "WebSockets"],
+    "github": "https://github.com",
+    "demo": "https://demo.com"
+  },
+  {
+    "id": "3",
+    "title": "NeuroSynth API Gateway",
+    "description": "A scalable API gateway written in Go that acts as a secure middleware for AI inference models. It provides rate limiting, caching, and comprehensive Prometheus metrics.",
+    "tags": ["Go", "Docker", "Redis", "Prometheus"],
+    "github": "https://github.com-2",
+    "demo": ""
+  }
+]

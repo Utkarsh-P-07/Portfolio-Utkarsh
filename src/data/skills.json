@@ -1,0 +1,14 @@
+[
+  {
+    "category": "Frontend Engine",
+    "skills": ["React & Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux Toolkit"]
+  },
+  {
+    "category": "Backend System",
+    "skills": ["Node.js & Express", "Go (Golang)", "PostgreSQL", "MongoDB", "GraphQL"]
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skills": ["Docker", "AWS (EC2, S3)", "CI/CD Pipelines", "Vercel", "Linux"]
+  }
+]

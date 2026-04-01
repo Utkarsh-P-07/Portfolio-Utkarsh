@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "news-drift-detection",
+    "title": "How I Built a News Drift Detection System",
+    "description": "An inside look at building an end-to-end ML pipeline to detect topic drift in real-time news streams.",
+    "date": "2026-03-26",
+    "tags": ["Machine Learning", "Data Engineering", "Python"]
+  },
+  {
+    "slug": "tf-idf-explained",
+    "title": "TF-IDF Explained with Real Examples",
+    "description": "Breaking down Term Frequency-Inverse Document Frequency using practical NLP examples you can try immediately.",
+    "date": "2026-02-15",
+    "tags": ["NLP", "Data Science", "Tutorial"]
+  },
+  {
+    "slug": "data-drift-ml",
+    "title": "What is Data Drift in Machine Learning?",
+    "description": "A comprehensive guide to understanding what data drift is, why models degrade over time, and how to monitor it effectively.",
+    "date": "2026-01-08",
+    "tags": ["MLOps", "Model Monitoring"]
+  }
+]
