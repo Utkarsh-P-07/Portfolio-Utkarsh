@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "role": "Software Engineering Intern",
+    "organization": "Nexus Digital Solutions",
+    "duration": "June 2023 - August 2023",
+    "bullets": [
+      "Assisted in migrating a legacy monolithic ordering system to a robust microservice architecture using Node.js and Docker.",
+      "Developed internal dashboard components in React, reducing administrative data retrieval time by 15%.",
+      "Collaborated heavily with the QA team to implement end-to-end Cypress tests, increasing test coverage by 20% across main production flows."
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Frontend Web Developer (Freelance)",
+    "organization": "Self-Employed",
+    "duration": "January 2022 - Present",
+    "bullets": [
+      "Built and deployed custom high-performance landing pages for 5+ local client businesses using Next.js and Tailwind CSS.",
+      "Optimized Core Web Vitals across client sites, consistently achieving 90+ Lighthouse performance scores.",
+      "Integrated third-party APIs including Stripe for payment processing and SendGrid for automated email workflows."
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Full-Stack Development Trainee",
+    "organization": "CodeStack Academy Cohort",
+    "duration": "August 2021 - December 2021",
+    "bullets": [
+      "Completed an intensive 500+ hour curriculum focused on modern web architecture, databases, and continuous integration.",
+      "Architected a capstone project involving real-time WebSocket communication and a secure PostgreSQL database schema.",
+      "Led daily standups and sprint planning for a team of 4 peers during collaborative build weeks."
+    ]
+  }
+]

@@ -3,12 +3,12 @@ import { motion } from 'framer-motion';
 import { cn } from '../../utils/cn';
 
 export default function Button({ children, variant = 'primary', className, as = 'button', href, ...props }) {
-  const baseStyles = "inline-flex items-center justify-center rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-[#0a0a0b] disabled:opacity-50 disabled:pointer-events-none";
+  const baseStyles = "inline-flex items-center justify-center rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-zinc-400 focus:ring-offset-2 focus:ring-offset-[#0d0d0d] disabled:opacity-50 disabled:pointer-events-none";
   
   const variants = {
-    primary: "bg-indigo-600 text-white hover:bg-indigo-500 hover:shadow-lg hover:shadow-indigo-500/25",
+    primary: "bg-[#333333] text-white hover:bg-[#444] hover:shadow-lg hover:shadow-black/20",
     secondary: "bg-white/10 text-zinc-100 hover:bg-white/15 border border-white/5",
-    outline: "border border-indigo-500/50 text-indigo-400 hover:bg-indigo-500/10",
+    outline: "border border-white/20 text-zinc-300 hover:bg-white/5 text-sm",
     ghost: "text-zinc-400 hover:text-zinc-100 hover:bg-white/5"
   };
 

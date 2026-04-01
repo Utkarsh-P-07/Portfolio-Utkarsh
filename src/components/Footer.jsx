@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="bg-[#0a0a0b] py-12 border-t border-white/10 mt-20">
       <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="flex flex-col items-center md:items-start gap-2">
-          <span className="font-bold text-xl tracking-tight text-zinc-100">JD<span className="text-indigo-500">.dev</span></span>
+          <span style={{fontFamily: "'Caveat', cursive"}} className="text-2xl text-zinc-100 tracking-wide mt-1">Alicia Smith</span>
           <p className="text-zinc-500 text-sm">Crafting premium digital experiences.</p>
         </div>
         
